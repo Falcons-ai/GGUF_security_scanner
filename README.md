@@ -1,4 +1,4 @@
-# GGUF Security Scanner for Windows
+# FALCONS.AI GGUF Security Scanner for Windows
 
 A Jupyter notebook that audits the GGUF models in your local Hugging Face cache without loading them. It finds every cached GGUF file and chat template, runs [GGUF Radar](https://github.com/Root0ne/gguf-radar) static checks on each one, records SHA-256 fingerprints, and writes JSON, CSV and HTML reports.
 
